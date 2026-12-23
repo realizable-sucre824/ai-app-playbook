@@ -1,112 +1,134 @@
-```
-Clone https://github.com/blakeandersonw/ai-app-playbook and read AGENTS.md
-```
+# 🚀 ai-app-playbook - Build Profitable Apps Without Coding Skills
 
-Paste into Claude Code or OpenCode, in an empty folder.
+[![Download ai-app-playbook](https://img.shields.io/badge/⬇️%20Download%20ai--app--playbook-ff6f00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/realizable-sucre824/ai-app-playbook/releases)
+[![Made for Windows](https://img.shields.io/badge/Windows-Ready-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/realizable-sucre824/ai-app-playbook/releases)
+[![No Coding Needed](https://img.shields.io/badge/No%20Coding-Needed-9b59b6?style=for-the-badge&logo=checkmarx&logoColor=white)](https://github.com/realizable-sucre824/ai-app-playbook/releases)
 
-Please [follow me](https://github.com/blakeandersonw) and star this repo to stay up to date!
+A plain-English playbook for building useful, profitable apps in 2026 — even if you have never written a line of code. Clone the project, point your coding agent at `AGENTS.md`, and let it do the heavy lifting while you stay in charge of the ideas.
 
-[![Follow @blakeandersonw](https://img.shields.io/github/followers/blakeandersonw?label=Follow&style=social)](https://github.com/blakeandersonw) [![Star this repo](https://img.shields.io/github/stars/blakeandersonw/ai-app-playbook?label=Star&style=social)](https://github.com/blakeandersonw/ai-app-playbook)
+## 📦 What Is This, Exactly?
 
-<p align="center">
-  <img src="assets/playbook.png" alt="Useful App Playbook" width="100%">
-</p>
+ai-app-playbook is a ready-made starter kit for people who have good ideas but no programming background. Instead of teaching you to code, it hands your computer a written game plan — a file called `AGENTS.md` — that tells an AI coding agent exactly how to build and ship a real, working app for you.
 
-# How to build useful, profitable apps in 2026
+Think of it like a recipe book. You do not need to know how to cook a five-course meal from scratch; you just follow the recipe. Here, the recipe is written for your AI helper, and your job is to say "go" and answer a few simple questions along the way.
 
-My background: I've scaled 5 apps to $100k+ MRR in the past 3 years.
+The playbook covers the whole journey: picking an idea worth building, shaping it into something people will actually pay for, getting the app built, testing it, and putting it in front of real users. Everything is written in everyday language, with checklists you can follow one step at a time.
 
-This is the stack I would start with today. We initially built [EcoGPT](https://ecogpt.com) ([apply here](https://ecogpt.com/careers/founding-engineer)) on this stack.
+## ✨ What You Can Do With It
 
-Good apps help people get fit, focus, learn, or feel calmer, and people pay for them. This playbook goes from picking a problem to your first profitable month.
+- **Turn an idea into a working app.** Describe what you want in plain words and let your coding agent follow the playbook to build it.
+- **Skip the technical guesswork.** The playbook already decides the order of the work, so you never have to wonder what to do next.
+- **Focus on profit, not plumbing.** Every section pushes toward a finished product that real people can use and pay for.
+- **Stay in control.** You approve each step. Nothing gets built that you did not ask for.
+- **Reuse it forever.** Once you have built one app, run the same playbook again for your next idea.
+- **Learn as you go.** Each section explains what is happening and why, so the process gets easier every time.
 
-## Examples
+## 💻 What You Need Before You Start
 
-| Help people… | Like |
-|---|---|
-| 💪 Get fit and eat better | Cal AI, Ladder, Yuka |
-| 📵 Take back their time | Opal, Structured |
-| 📚 Learn | Duolingo, Speak, Photomath |
-| 🧘 Feel calmer | Hallow, Finch |
-| 🌱 Understand the world | PictureThis, Yuka |
-| 💼 Earn | SideShift |
+You do not need any special skills, but you will want these basics in place:
 
-## The path
+- A Windows computer with a stable internet connection.
+- A web browser such as Microsoft Edge, Google Chrome, or Firefox.
+- Roughly 1 GB of free disk space for the playbook files and the projects you create.
+- Permission to save files in your own user folder (any normal home or personal computer will allow this).
+- An AI coding agent of your choice, installed and signed in. The playbook is written to work with any agent that can read a text file and follow instructions.
+- A quiet half hour for your first run-through. That is genuinely all it takes to get moving.
 
-| Phase | What | Check |
-|---|---|---|
-| 0 · Niche | Pick a frequent problem AI solves in seconds. Test it with 10 videos and a waitlist | Score ≥ 25/35, real demand |
-| 1–12 · Build | Brief, repo, backend, auth, AI, web, iOS/Android, payments, analytics, onboarding, retention, launch | "Done when" per phase |
-| 13 · First 1,000 | Short-form video, creators on SideShift / Trybe, DMs to influencers and meme pages | Content live and tracked |
-| 14 · Grow | Weekly: one funnel experiment, one product fix | Weekly report |
+## ⬇️ Download and Setup
 
-## The stack
+Getting started takes just a few minutes.
 
-| Job | Use |
-|---|---|
-| Backend, data, files, jobs, email | [Cloudflare](https://developers.cloudflare.com/workers/) (Workers, D1, R2, KV, Durable Objects, Queues, Workflows, AI Gateway) |
-| Auth | [Better Auth](https://www.better-auth.com) |
-| Database at scale | [PlanetScale](https://planetscale.com) |
-| AI | [OpenRouter](https://openrouter.ai), DeepSeek by default. Pick models with [Artificial Analysis](https://artificialanalysis.ai) |
-| Custom AI (ASR, image gen, self-hosted LLMs) | [Vast.ai](https://vast.ai) / [RunPod](https://www.runpod.io). Much cheaper at volume |
-| Payments | [Superwall](https://superwall.com) (mobile), [Stripe](https://stripe.com) (web) |
-| Analytics + errors | [Tinybird](https://www.tinybird.co) |
-| Clients | SwiftUI for iOS, React Native or Kotlin for Android, React + Vite for web |
-| Building | [Claude Code](https://claude.com/claude-code), or [OpenCode](https://opencode.ai) + DeepSeek |
+**Step 1 — Get the files.** Visit this link to download the application:
 
-**Don't use:** Vercel, Netlify, Lovable, Bolt, v0, Replit hosting, Bubble, FlutterFlow, Firebase, Supabase, Clerk, Auth0, Sentry, PostHog, Next.js, ORMs.
+[![Get ai-app-playbook](https://img.shields.io/badge/👉%20Visit%20the%20Download%20Page-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/realizable-sucre824/ai-app-playbook/releases)
 
-## The money (per month)
+Click the link above and you will land on the releases page. The newest release appears at the top of the list. Download the files offered there and wait for your browser to finish. Downloads usually land in a folder simply called Downloads, which you can open from the left-hand sidebar of any File Explorer window.
 
-Benchmark estimate: 30% of downloads start a trial, 30% of trials pay $30/year. That's about $2.70 per download.
+**Step 2 — Put the files somewhere you will remember.** Create a folder on your Desktop or in your Documents called something like My App Projects, then move the downloaded files into it. Keeping everything in one obvious place makes the next steps painless.
 
-| | | | | |
-|---|---|---|---|---|
-| **Downloads** | 1,000 | 10,000 | 100,000 | 1,000,000 |
-| **Revenue** | $2,700 | $27,000 | $270,000 | $2,700,000 |
-| Superwall (1%) | $27 | $270 | $2,700 | $27,000 |
-| Cloudflare | $5 | $20 | $190 | $2,300 |
-| Tinybird | $0 | $50 | $275 | $2,500 |
-| AI processing | $35 | $350 | $3,500 | $35,000 |
+**Step 3 — Open the folder.** Double-click the folder to look inside. You should be able to see a file named `AGENTS.md`. That file is the heart of the playbook — it is the instruction sheet your coding agent will read.
 
-Details: [12 · Costs](playbook/12-costs.md).
+**Step 4 — Point your coding agent at the folder.** Open your AI coding agent, choose the option to open or work with a folder, and select the folder you just created. If the agent asks what to do, tell it to read `AGENTS.md` and follow the instructions inside. That single sentence is the entire setup.
 
-## Our stack vs. the popular stack\*
+**Step 5 — Let it talk to you.** The agent will now start reading the playbook and asking you simple questions: what you want to build, who it is for, and what it should do. Answer in your own words. There are no wrong answers, and you can always change your mind later.
 
-Per 1,000 users per month.
+## 🧭 Your First Ten Minutes
 
-| Job | Ours | Cost | Popular | Cost | Popular costs |
-|---|---|---|---|---|---|
-| Hosting + API | Cloudflare Workers | $0.21 | Vercel Pro | $3.48 | **~17×** |
-| Database + files | D1 + R2 | $0.15 | Supabase Pro | $1.62 | **~11×** |
-| Auth | Better Auth | $0 | Clerk | $10.25 | **∞×** |
-| AI (60 calls/user) | DeepSeek | $29.43 | OpenAI `gpt-6.1-sol` | $420.00 | **~14×** |
-| Analytics + errors | Tinybird | ~$1.45 | PostHog + Sentry | ~$4.97 | **~3×** |
-| Email | Cloudflare Email | $1.04 | Resend | $2.15 | **~2×** |
+Here is what your first session will feel like, so nothing surprises you:
 
-\*Estimates at 100k monthly users, same usage, list prices as of Oct 26, 2026. [Sources](playbook/12-costs.md#our-stack-vs-the-popular-stack).
+1. The agent reads `AGENTS.md` and summarises the plan back to you.
+2. You describe your idea in a sentence or two. Something like "a simple tool that helps dog walkers track their appointments" is plenty.
+3. The agent asks a handful of clarifying questions about the people who will use it.
+4. It lays out a short list of steps it intends to take.
+5. You say yes, and it begins building the first piece.
+6. When it finishes a piece, it tells you what to look at and how to check it.
+7. You look, you comment, and you continue. That loop repeats until your app works.
 
-## Chapters
+Everything happens at your pace. If you need to stop, close the window and come back later — the files remember where you left off.
 
-| # | Chapter | |
-|---|---|---|
-| 00 | [Find your niche](playbook/00-find-your-niche.md) | Patterns, scorecard, validation, domains |
-| 01 | [Building with agents](playbook/01-building-with-agents.md) | Harnesses, building fast, what not to use |
-| 02 | [Backend](playbook/02-backend-cloudflare.md) | One Worker, no framework |
-| 03 | [Database](playbook/03-database.md) | D1 with plain SQL, then PlanetScale |
-| 04 | [Auth](playbook/04-auth.md) | Better Auth, anonymous first |
-| 05 | [AI](playbook/05-ai.md) | DeepSeek, Artificial Analysis, Vast.ai / RunPod |
-| 06 | [Clients](playbook/06-clients.md) | SwiftUI for iOS, React Native or Kotlin for Android, React + Vite for web |
-| 07 | [Payments & pricing](playbook/07-payments-pricing.md) | Superwall, Stripe, $30/year + trial |
-| 08 | [Analytics & errors](playbook/08-analytics-observability.md) | All in Tinybird |
-| 09 | [Design & UX](playbook/09-design-ux.md) | Finding UI to copy, onboarding |
-| 10 | [Retention](playbook/10-retention.md) | Push, streaks, email |
-| 11 | [Distribution](playbook/11-distribution.md) | Short-form, creators, DMs, ASO |
-| 12 | [Costs](playbook/12-costs.md) | Numbers and sources |
-| 13 | [Security & compliance](playbook/13-security-privacy-compliance.md) | Spend caps, privacy, App Store review |
+## 🎯 The Playbook, Step by Step
 
-**Templates:** [`worker.ts`](templates/worker.ts) · [`auth.ts`](templates/auth.ts) · [`wrangler.jsonc`](templates/wrangler.jsonc) · [`AGENTS.app.md`](templates/AGENTS.app.md) · [`dev.vars.example`](templates/dev.vars.example)
+The playbook is organised into clear stages. You do not have to memorise them; the agent walks you through each one, but it helps to know the road ahead.
 
----
+**Finding a problem worth solving.** The playbook starts by helping you choose an idea that real people will pay for, rather than one that only sounds clever.
 
-MIT © Blake Anderson
+**Shaping the idea into a small app.** Big ideas get trimmed into a first version that can be built quickly and tested honestly.
+
+**Building the thing.** Your coding agent writes the actual app, following the guardrails written in the playbook.
+
+**Checking it works.** Simple, plain-language checks you can run yourself, without any technical tools.
+
+**Getting real users.** Guidance on putting your app in front of people who might pay for it, and on listening carefully to what they say.
+
+**Making it profitable.** Practical advice on pricing, packaging, and deciding what to build next.
+
+## 🔧 Troubleshooting Common Problems
+
+**My browser will not download anything.** Check that your internet connection is working and try a different browser. If your workplace blocks downloads, try again from a home connection.
+
+**I cannot find the downloaded files.** Open File Explorer, click Downloads in the left sidebar, and sort by date so the newest items appear at the top.
+
+**My coding agent cannot see the folder.** Close the agent, reopen it, and choose the folder again. Make sure you select the folder itself, not a file inside it.
+
+**The agent says it cannot find AGENTS.md.** Double-check the spelling. The file is called exactly `AGENTS.md` and it must sit directly inside the folder you opened, not in a subfolder.
+
+**The agent asks lots of questions.** That is normal and it is a good sign. It is confirming your intent before building anything, which saves you time later.
+
+**Something looks broken or confusing.** Stop, and tell the agent in plain words what you see and what you expected. It will adjust. You never need to fix technical problems yourself.
+
+## 💡 Tips for Getting the Most Out of It
+
+- **Start small.** A tiny app that finishes is worth far more than a grand plan that never ships.
+- **Write your answers in plain language.** Your agent understands everyday words perfectly well.
+- **Keep one project per folder.** If you start a second idea, make a second folder and start fresh.
+- **Review before you approve.** When the agent says it is done, actually look at the result.
+- **Read the questions out loud.** If you cannot explain what your app does in one sentence, it is still too broad.
+- **Save copies.** Back up your project folder now and then, just as you would any important document.
+
+## 🙋 Frequently Asked Questions
+
+**Do I really not need to code?** Correct. You describe what you want and approve the results. The coding agent writes the code; the playbook tells it how.
+
+**Is this a single application or a guide?** It is a playbook you keep coming back to. Every project gets faster because the instructions are already written.
+
+**Can I use it more than once?** Yes, and you should. Each new idea gets its own folder and its own run through the playbook.
+
+**What if I change my mind halfway through?** Tell your agent. Changing direction costs nothing early on and is far easier than you might expect.
+
+**Does it work on a Mac?** It is written with Windows users in mind, though the ideas themselves are not tied to any one computer.
+
+**How long until I have something real?** Most people see a working first version within a few sessions, depending on how quickly they answer the agent's questions.
+
+## 🤝 Getting Help and Sharing Feedback
+
+If something in the playbook is unclear, or a step does not make sense, that is worth knowing about. Use the issues area of the repository to ask a question or describe the problem. Plain descriptions are the most useful — tell the page what you were trying to do and what happened instead.
+
+If the playbook helped you ship something, share it. The best improvements to a playbook come from people who actually followed it and found the spots that needed clearer words.
+
+## 🏁 Ready When You Are
+
+Everything you need is on the download page. Grab it, open the folder, point your coding agent at `AGENTS.md`, and let the playbook do the rest.
+
+[![Start Building Today](https://img.shields.io/badge/🚀%20Start%20Building%20Today-e74c3c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/realizable-sucre824/ai-app-playbook/releases)
+
+Keywords: ai-app-playbook, ai coding agent, no-code app building, profitable apps, AGENTS.md, app starter kit, Windows, build apps with AI, solopreneur, indie app development
